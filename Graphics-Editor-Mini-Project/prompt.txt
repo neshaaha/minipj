@@ -1,0 +1,11 @@
+Develop a menu-driven Graphics Editor application in C.
+
+Requirements:
+- Use a 2D character array as the drawing canvas.
+- Draw Rectangle, Line, Circle, and Triangle using '*' and '_'.
+- Allow users to add, delete, and modify shapes.
+- Store shape information using structures.
+- Assign unique IDs to shapes.
+- Display the canvas after every operation.
+- Use standard C libraries.
+- Compile using GCC in Visual Studio Code.
